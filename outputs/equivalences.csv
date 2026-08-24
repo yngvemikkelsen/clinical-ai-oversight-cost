@@ -1,0 +1,4 @@
+requirement,k_eur_per_retrieval,seconds_of_clinician_time,clinician_hours_per_year
+contributes as much as K does,0.00248,0.097,3.58
+shifts p* by 0.001,0.08797,3.443,127.19
+shifts p* by 0.01,0.87973,34.426,1271.87

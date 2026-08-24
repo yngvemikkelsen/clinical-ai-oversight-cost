@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "clinical-ai-oversight-cost"
+message: "If you use this software, please cite both the software and the associated paper."
+type: software
+authors:
+  - family-names: Mikkelsen
+    given-names: Yngve
+    orcid: "https://orcid.org/0000-0003-1543-3805"
+    affiliation: "Saïd Business School, University of Oxford"
+license: MIT
+repository-code: "https://github.com/[user]/clinical-ai-oversight-cost"
+abstract: >-
+  Reproduction materials for a decision-analytic treatment of clinician
+  verification as a per-case resource in clinical AI deployment. Derives the
+  scale-invariance of per-case oversight cost relative to fixed strategy cost
+  and reproduces the manuscript tables.
+keywords:
+  - clinical artificial intelligence
+  - health technology assessment
+  - human oversight
+  - automation bias
+  - patient safety
+preferred-citation:
+  type: article
+  title: "Pricing the cognitive space that meaningful oversight of clinical AI requires"
+  authors:
+    - family-names: Mikkelsen
+      given-names: Yngve
+      orcid: "https://orcid.org/0000-0003-1543-3805"
+  journal: "[journal]"
+  year: 2026
+  doi: "[to be added on acceptance]"

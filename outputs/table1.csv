@@ -1,0 +1,5 @@
+verification_per_retrieval_s,cost_eur,five_year_total_eur,multiple_of_K,shift_in_p_star
+15,0.38,227000.0,155,0.004
+30,0.77,454000.0,309,0.009
+60,1.53,908000.0,618,0.017
+120,3.07,1816000.0,1237,0.035
